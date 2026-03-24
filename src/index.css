@@ -32,13 +32,35 @@ body {
   margin: 0;
   display: flex;
   place-items: center;
+  background-color: rgb(88, 125, 212);
   min-width: 320px;
   min-height: 100vh;
+  justify-content: center;   /* horizontal center */
+  align-items: center;       /* vertical center */
+  height: 120vh;             /* full screen height */
+  margin: 0;
 }
+
 
 h1 {
   font-size: 3.2em;
   line-height: 1.1;
+}
+
+
+input {
+  background-color: #f9f9f9;
+  padding: 10px;
+  border: 2px solid #ccc;
+  border-radius: 8px;
+  font-size: 16px;
+  width: 250px;
+  outline: none;
+}
+
+input:focus {
+  border-color: #4CAF50;
+  box-shadow: 0 0 5px rgba(76, 175, 80, 0.5);
 }
 
 button {

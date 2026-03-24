@@ -43,7 +43,7 @@ import MedicationList from "./components/MedicationList";
 function App() {
   return (
     <div className="min-h-screen bg-bg text-gray-900">
-      <h1 className="text-3xl font-bold text-center pt-8">Epilepsy Tracker</h1>
+      <h1 className="text-3xl font-bold text-center pt-8">Medication Tracker</h1>
       <AddMedicationForm />
       <MedicationList />
     </div>
